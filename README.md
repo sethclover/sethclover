@@ -3,7 +3,7 @@
 
 🏫  I'm currently pursuing a **Software Engineering**⚙️ and *Philosophy*💭 undergraduate degree at Iowa State University<br>
 🖥️  I am dedicated to using creativity and logic the drive the innovative implications of technology<br>
-🧑‍💼  Currently searching for full-time and internship opportunities for the Summer of 2026 as a new graduate <br>
+🧑‍💼  Currently preparing for my future role of Software Engineer 1 at **Garmin** in Olathe, Kansas!<br>
 👉  You can easily reach me at [sclover@iastate.edu](mailto:sclover@iastate.edu)  or connect with me on my [LinkedIn](https://www.linkedin.com/in/sethclover/)<br>
 📜  And... you can easily download my resume right [here](SethCloverResume.pdf) ⬅️<br>
 
